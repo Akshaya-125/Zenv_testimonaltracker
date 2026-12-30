@@ -1,19 +1,19 @@
 ﻿import { Hono } from 'hono';
 import { cors } from 'hono/cors';
 import { logger } from 'hono/logger';
-import { submissionsRoute } from './routes/submissions';
-import { adminRoute } from './routes/admin';
-import { authRoute } from './routes/auth';
-import { candidateRoute } from './routes/candidate';
-import { uploadsRoute } from './routes/uploads';
-import { referralsRoute } from './routes/referrals';
-import { reviewsRoute } from './routes/reviews';
-import { feedRoute } from './routes/feed';
-import { reportsRoute } from './routes/reports';
-import { adminContentReportsRoute } from './routes/adminContentReports';
-import { sweepExpiredTakedowns } from './moderation';
-import { cacheRoute } from './routes/cache';
-import { invalidateCache } from './cache';
+import { submissionsRoute } from './routes/submissions.js';
+import { adminRoute } from './routes/admin.js';
+import { authRoute } from './routes/auth.js';
+import { candidateRoute } from './routes/candidate.js';
+import { uploadsRoute } from './routes/uploads.js';
+import { referralsRoute } from './routes/referrals.js';
+import { reviewsRoute } from './routes/reviews.js';
+import { feedRoute } from './routes/feed.js';
+import { reportsRoute } from './routes/reports.js';
+import { adminContentReportsRoute } from './routes/adminContentReports.js';
+import { sweepExpiredTakedowns } from './moderation.js';
+import { cacheRoute } from './routes/cache.js';
+import { invalidateCache } from './cache.js';
 
 const app = new Hono();
 
