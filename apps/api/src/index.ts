@@ -67,11 +67,12 @@ app.onError((err, c) => {
   return c.json({ error: 'Internal server error' }, 500);
 });
 
-const port = Number(process.env.PORT || 3001);
+// const port = Number(process.env.PORT || 3001);
 
-export default {
-  port,
-  fetch: app.fetch,
-};
+// export default {
+//   port,
+//   fetch: app.fetch,
+// };
 
-console.log(`ZenV API listening on http://localhost:${port}`);
+// console.log(`ZenV API listening on http://localhost:${port}`);
+export default app;
