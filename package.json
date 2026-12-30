@@ -1,0 +1,23 @@
+{
+  "name": "zenv-pilot-tracker",
+  "private": true,
+  "packageManager": "bun@1.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bun run --filter '@zenv/*' --parallel dev",
+    "build": "bun run --filter '@zenv/*' --parallel --if-present build",
+    "lint": "bun run --filter '@zenv/*' --parallel lint",
+    "dev:api": "bun run --filter @zenv/api dev",
+    "dev:web": "bun run --filter @zenv/web dev",
+    "db:generate": "bun run --filter @zenv/api db:generate",
+    "db:migrate": "bun run --filter @zenv/api db:migrate",
+    "db:push": "bun run --filter @zenv/api db:push"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  }
+}

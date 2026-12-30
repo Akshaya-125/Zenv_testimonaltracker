@@ -1,0 +1,171 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZenV Pilot Tracker</title>
+    <meta name="description" content="Submit your ZenV pilot contribution and track pilot outcomes." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <style>
+      /* Pre-bundle boot skeleton: shown before JS/CSS bundles finish downloading. */
+      body { margin: 0; background-color: #F2F6F4; }
+      .boot-header {
+        background: rgba(255, 255, 255, 0.86);
+        border-bottom: 1px solid rgba(201, 214, 209, 0.7);
+      }
+      .boot-header-inner {
+        width: min(1160px, calc(100% - 48px));
+        min-height: 68px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+      .boot-brand { display: flex; align-items: center; gap: 12px; }
+      .boot-mark {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #14705D 0%, #1E9477 100%);
+        flex-shrink: 0;
+      }
+      .boot-bar {
+        position: relative;
+        overflow: hidden;
+        display: block;
+        background: #E5EEE9;
+        border-radius: 8px;
+      }
+      .boot-bar::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        transform: translateX(-100%);
+        background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.72) 50%, rgba(255, 255, 255, 0) 100%);
+        animation: boot-shimmer 1.55s ease-in-out infinite;
+      }
+      @keyframes boot-shimmer {
+        100% { transform: translateX(100%); }
+      }
+      .boot-nav { display: flex; align-items: center; gap: 14px; }
+      .boot-main { padding: 36px 0 64px; }
+      .boot-container { width: min(1160px, calc(100% - 48px)); margin: 0 auto; }
+      .boot-stats {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 18px;
+        margin: 26px 0 28px;
+      }
+      .boot-card {
+        background: #fff;
+        border: 1px solid #E0E8E5;
+        border-radius: 16px;
+        padding: 22px 24px;
+      }
+      .boot-table-row {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr 1.6fr 0.9fr;
+        gap: 20px;
+        padding: 16px 0;
+        border-top: 1px solid #EEF3F1;
+      }
+      .boot-admin body { background-color: #f4f7fb; }
+      .boot-admin .boot-header { border-bottom-color: #dce5ee; }
+      .boot-admin .boot-mark { background: #10263d; }
+      .boot-admin .boot-bar { background: #E4ECF3; }
+      .boot-admin .boot-card { border-color: #dce5ee; border-radius: 10px; }
+      @media (max-width: 760px) {
+        .boot-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .boot-nav .boot-bar:nth-child(n+3) { display: none; }
+        .boot-table-row { grid-template-columns: 1fr 1fr; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .boot-bar::after { animation: none !important; transform: none !important; }
+      }
+    </style>
+    <script>
+      if (window.location.pathname.indexOf('/admin') === 0) {
+        document.documentElement.classList.add('boot-admin');
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot-shell" role="status" aria-live="polite" aria-label="Loading ZenV Pilot Tracker">
+        <div class="boot-header">
+          <div class="boot-header-inner">
+            <div class="boot-brand">
+              <span class="boot-mark" aria-hidden="true"></span>
+              <span class="boot-bar" style="width: 168px; height: 20px" aria-hidden="true"></span>
+            </div>
+            <div class="boot-nav" aria-hidden="true">
+              <span class="boot-bar" style="width: 84px; height: 32px; border-radius: 999px"></span>
+              <span class="boot-bar" style="width: 72px; height: 32px; border-radius: 999px"></span>
+              <span class="boot-bar" style="width: 76px; height: 34px; border-radius: 10px"></span>
+            </div>
+          </div>
+        </div>
+        <main class="boot-main">
+          <div class="boot-container" aria-hidden="true">
+            <span class="boot-bar" style="width: 132px; height: 18px; border-radius: 999px; margin-bottom: 14px"></span>
+            <span class="boot-bar" style="width: min(310px, 80vw); height: 34px; margin-bottom: 12px"></span>
+            <span class="boot-bar" style="width: min(500px, 90%); height: 14px"></span>
+            <div class="boot-stats">
+              <div class="boot-card">
+                <span class="boot-bar" style="width: 96px; height: 11px"></span>
+                <span class="boot-bar" style="width: 58px; height: 30px; margin-top: 14px"></span>
+                <span class="boot-bar" style="width: 120px; height: 12px; margin-top: 12px"></span>
+              </div>
+              <div class="boot-card">
+                <span class="boot-bar" style="width: 96px; height: 11px"></span>
+                <span class="boot-bar" style="width: 58px; height: 30px; margin-top: 14px"></span>
+                <span class="boot-bar" style="width: 120px; height: 12px; margin-top: 12px"></span>
+              </div>
+              <div class="boot-card">
+                <span class="boot-bar" style="width: 96px; height: 11px"></span>
+                <span class="boot-bar" style="width: 58px; height: 30px; margin-top: 14px"></span>
+                <span class="boot-bar" style="width: 120px; height: 12px; margin-top: 12px"></span>
+              </div>
+              <div class="boot-card">
+                <span class="boot-bar" style="width: 96px; height: 11px"></span>
+                <span class="boot-bar" style="width: 58px; height: 30px; margin-top: 14px"></span>
+                <span class="boot-bar" style="width: 120px; height: 12px; margin-top: 12px"></span>
+              </div>
+            </div>
+            <div class="boot-card">
+              <span class="boot-bar" style="width: 180px; height: 18px; margin-bottom: 18px"></span>
+              <div class="boot-table-row">
+                <span class="boot-bar" style="width: 80%; height: 13px"></span>
+                <span class="boot-bar" style="width: 75%; height: 13px"></span>
+                <span class="boot-bar" style="width: 90%; height: 13px"></span>
+                <span class="boot-bar" style="width: 64px; height: 24px; border-radius: 999px; justify-self: end"></span>
+              </div>
+              <div class="boot-table-row">
+                <span class="boot-bar" style="width: 72%; height: 13px"></span>
+                <span class="boot-bar" style="width: 84%; height: 13px"></span>
+                <span class="boot-bar" style="width: 78%; height: 13px"></span>
+                <span class="boot-bar" style="width: 64px; height: 24px; border-radius: 999px; justify-self: end"></span>
+              </div>
+              <div class="boot-table-row">
+                <span class="boot-bar" style="width: 88%; height: 13px"></span>
+                <span class="boot-bar" style="width: 68%; height: 13px"></span>
+                <span class="boot-bar" style="width: 86%; height: 13px"></span>
+                <span class="boot-bar" style="width: 64px; height: 24px; border-radius: 999px; justify-self: end"></span>
+              </div>
+              <div class="boot-table-row">
+                <span class="boot-bar" style="width: 76%; height: 13px"></span>
+                <span class="boot-bar" style="width: 80%; height: 13px"></span>
+                <span class="boot-bar" style="width: 70%; height: 13px"></span>
+                <span class="boot-bar" style="width: 64px; height: 24px; border-radius: 999px; justify-self: end"></span>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
