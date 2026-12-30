@@ -1,7 +1,7 @@
 import { and, lte, isNotNull } from 'drizzle-orm';
 import { REPORT_TAKEDOWN_PURGE_DAYS } from '@zenv/shared';
 import { invalidateCache } from './cache';
-import { db } from './db';
+import { db } from './db/index.js';
 import { profileReviews, submissions, users } from './db/schema';
 
 let sweepInFlight: Promise<{ submissions: number; comments: number; profiles: number }> | null = null;

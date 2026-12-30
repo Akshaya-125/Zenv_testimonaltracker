@@ -1,6 +1,6 @@
 import { and, count, eq, gte, lt } from 'drizzle-orm';
 import { CACHE_TTL_MS, cached } from './cache';
-import { db } from './db';
+import { db } from './db/index.js';
 import { candidateFeatureLimits, referralInvites, submissions } from './db/schema';
 import type {
   CandidateFeatureLimit,

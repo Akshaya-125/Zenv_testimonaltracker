@@ -1,7 +1,7 @@
 ﻿import { Hono } from 'hono';
 import { and, eq } from 'drizzle-orm';
 import { zValidator } from '@hono/zod-validator';
-import { db } from '../db';
+import { db } from '../db/index.js';
 import { submissions, consentRecords, referralInvites } from '../db/schema';
 import { createSubmissionSchema } from '../validation';
 import { optionalAuth } from '../middleware';

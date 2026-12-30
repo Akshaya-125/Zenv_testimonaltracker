@@ -8,7 +8,7 @@ import type {
   ProfileReviewDirectoryResponse,
 } from '@zenv/shared';
 import { CACHE_TTL_MS, cached } from '../cache';
-import { db } from '../db';
+import { db } from '../db/index.js';
 import { profileLikes, profileReviews, submissions, users } from '../db/schema';
 import { requireAuth } from '../middleware';
 import {

@@ -1,6 +1,6 @@
 import { Hono } from 'hono';
 import { and, desc, eq, isNull, sql } from 'drizzle-orm';
-import { db } from '../db';
+import { db } from '../db/index.js';
 import {
   submissions,
   consentRecords,

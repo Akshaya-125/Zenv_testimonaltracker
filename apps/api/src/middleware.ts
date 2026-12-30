@@ -1,7 +1,7 @@
 ﻿import { Context, Next } from 'hono';
 import { eq } from 'drizzle-orm';
 import { getBearerToken, verifyAuthToken, type AuthPayload } from './auth';
-import { db } from './db';
+import { db } from './db/index.js';
 import { users } from './db/schema';
 
 declare module 'hono' {

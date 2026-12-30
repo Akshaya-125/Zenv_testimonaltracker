@@ -1,6 +1,6 @@
 ﻿import { createHash, createHmac, randomInt, randomBytes, scryptSync, timingSafeEqual } from 'crypto';
 import { and, eq, isNull } from 'drizzle-orm';
-import { db } from './db';
+import { db } from './db/index.js';
 import { emailVerificationTokens } from './db/schema';
 import { sendVerificationEmail } from './email';
 import type { AdminFeature } from '@zenv/shared';

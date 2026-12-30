@@ -1,6 +1,6 @@
 import { randomBytes } from 'crypto';
 import { and, eq, gt, isNull } from 'drizzle-orm';
-import { db } from './db';
+import { db } from './db/index.js';
 import { referralInvites } from './db/schema';
 import type { CreateSubmissionInput } from './validation';
 import { REFERRAL_INVITE_DAYS } from '@zenv/shared';

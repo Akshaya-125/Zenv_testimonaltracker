@@ -3,7 +3,7 @@ import { createHash, randomInt } from 'crypto';
 import { zValidator } from '@hono/zod-validator';
 import { and, eq, gt, isNull, sql } from 'drizzle-orm';
 import { CACHE_TTL_MS, cached } from '../cache';
-import { db } from '../db';
+import { db } from '../db/index.js';
 import {
   emailVerificationTokens,
   profileLikes,

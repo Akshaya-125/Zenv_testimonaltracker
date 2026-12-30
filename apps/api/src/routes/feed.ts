@@ -2,7 +2,7 @@ import { Hono } from 'hono';
 import { and, desc, eq, inArray, isNull } from 'drizzle-orm';
 import type { FeedPostItem, FeedResponse } from '@zenv/shared';
 import { CACHE_TTL_MS, cached, cachedJson } from '../cache';
-import { db } from '../db';
+import { db } from '../db/index.js';
 import { contentReports, submissions } from '../db/schema';
 import { requireAuth } from '../middleware';
 

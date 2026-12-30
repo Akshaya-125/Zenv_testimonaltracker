@@ -1,7 +1,7 @@
 ﻿import { Hono, type Context } from 'hono';
 import { zValidator } from '@hono/zod-validator';
 import { and, desc, eq, gte, inArray, isNotNull, isNull, lt, sql, type SQL } from 'drizzle-orm';
-import { db } from '../db';
+import { db } from '../db/index.js';
 import {
   submissions,
   consentRecords,

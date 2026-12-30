@@ -2,7 +2,7 @@ import { Hono, type Context } from 'hono';
 import { deleteCookie, getCookie, setCookie } from 'hono/cookie';
 import { randomBytes } from 'crypto';
 import { and, eq, gt, isNull } from 'drizzle-orm';
-import { db } from '../db';
+import { db } from '../db/index.js';
 import { referralInvites, users } from '../db/schema';
 import { createAuthToken } from '../auth';
 import { lookupActiveReferral } from '../referrals';

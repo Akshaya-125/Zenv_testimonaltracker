@@ -9,7 +9,7 @@ import {
   type ReportRecord,
   type ReportTargetType,
 } from '@zenv/shared';
-import { db } from '../db';
+import { db } from '../db/index.js';
 import {
   accountScoreEvents,
   contentReports,

@@ -6,7 +6,7 @@ import {
   type ScoreEventReason,
 } from '@zenv/shared';
 import { accountScoreEvents, contentReports, users } from './db/schema';
-import type { Db } from './db';
+import type { Db } from './db/index.js';
 
 type Tx = Parameters<Parameters<Db['transaction']>[0]>[0];
 

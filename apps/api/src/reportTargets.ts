@@ -1,6 +1,6 @@
 import { and, eq, inArray, isNull } from 'drizzle-orm';
 import { SUBMISSION_TYPE_LABELS, type ReportTargetSnapshot, type ReportTargetType } from '@zenv/shared';
-import { db } from './db';
+import { db } from './db/index.js';
 import { profileReviews, submissions, users } from './db/schema';
 
 export const UUID_RE =

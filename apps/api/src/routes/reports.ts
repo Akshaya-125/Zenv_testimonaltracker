@@ -8,7 +8,7 @@ import {
   type ReportSubmitResponse,
   type ReportTargetType,
 } from '@zenv/shared';
-import { db } from '../db';
+import { db } from '../db/index.js';
 import { contentReports, users } from '../db/schema';
 import { requireAuth } from '../middleware';
 import { createReportSchema } from '../validation';
